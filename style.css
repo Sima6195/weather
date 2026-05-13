@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Outfit", sans-serif;
+    background: url("https://images3.alphacoders.com/109/1091500.jpg")
+      no-repeat center center/cover;
+    min-height: 100vh;
+    color: #ffffff;
+  }
+  
+  /* Dark overlay */
+  .app-wrap {
+    min-height: 100vh;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(6px);
+  
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Header */
+  header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  
+    padding: 40px 20px 20px;
+  }
+  
+  /* Search Input */
+  header input {
+    width: 100%;
+    max-width: 320px;
+  
+    padding: 14px 20px;
+  
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+  
+    background: rgba(255, 255, 255, 0.08);
+  
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 400;
+  
+    outline: none;
+  
+    backdrop-filter: blur(10px);
+  
+    transition: 0.3s ease;
+  }
+  
+  header input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+  }
+  
+  header input:focus {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+  
+  /* Search Button */
+  .search-btn {
+    padding: 14px 22px;
+  
+    border: none;
+    border-radius: 14px;
+  
+    background: rgba(255, 255, 255, 0.12);
+  
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+  
+    cursor: pointer;
+  
+    backdrop-filter: blur(10px);
+  
+    transition: 0.3s ease;
+  }
+  
+  .search-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+  
+  /* Main Section */
+  main {
+    flex: 1;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    padding: 20px;
+  }
+  
+  /* Weather Card */
+  .weather-card {
+    width: 100%;
+    max-width: 420px;
+  
+    padding: 35px;
+  
+    border-radius: 24px;
+  
+    background: rgba(255, 255, 255, 0.08);
+  
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  
+    backdrop-filter: blur(14px);
+  
+    text-align: center;
+  
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* City */
+  .location .city {
+    font-size: 34px;
+    font-weight: 700;
+  
+    margin-bottom: 8px;
+  
+    letter-spacing: 1px;
+  }
+  
+  /* Date */
+  .location .date {
+    font-size: 15px;
+  
+    opacity: 0.8;
+  
+    margin-bottom: 25px;
+  }
+  
+  /* Temperature */
+  .current .temp {
+    font-size: 90px;
+    font-weight: 800;
+  
+    margin: 20px 0;
+  
+    line-height: 1;
+  
+    text-shadow: 0 5px 20px rgba(0, 0, 0, 0.35);
+  }
+  
+  .current .temp span {
+    font-size: 45px;
+    font-weight: 300;
+  }
+  
+  /* Weather Text */
+  .current .weather {
+    font-size: 28px;
+    font-weight: 600;
+  
+    margin-bottom: 18px;
+  
+    text-transform: capitalize;
+  }
+  
+  /* Hi Low */
+  .current .hi-low {
+    font-size: 18px;
+  
+    opacity: 0.9;
+  
+    margin-bottom: 25px;
+  }
+  
+  /* Extra Info */
+  .extra-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+  
+    margin-top: 20px;
+  }
+  
+  .info-box {
+    flex: 1;
+  
+    padding: 16px;
+  
+    border-radius: 16px;
+  
+    background: rgba(255, 255, 255, 0.06);
+  
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  
+  .info-box h4 {
+    font-size: 14px;
+    font-weight: 500;
+  
+    opacity: 0.7;
+  
+    margin-bottom: 8px;
+  }
+  
+  .info-box p {
+    font-size: 18px;
+    font-weight: 600;
+  }
+  
+  /* Weather Icon */
+  .weather-icon {
+    width: 110px;
+    margin: 10px auto;
+  }
+  
+  /* Responsive */
+  @media (max-width: 500px) {
+  
+    .weather-card {
+      padding: 25px;
+    }
+  
+    .current .temp {
+      font-size: 70px;
+    }
+  
+    .location .city {
+      font-size: 28px;
+    }
+  
+    .extra-info {
+      flex-direction: column;
+    }
+  
+    header {
+      flex-direction: column;
+    }
+  
+    header input {
+      max-width: 100%;
+    }
+  }
